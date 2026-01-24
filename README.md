@@ -66,9 +66,13 @@ Focus on fundamentals before optimization
 ## Get in touch
 
 📧 Email: your-email@gmail.com
+
 🔗 LinkedIn: https://www.linkedin.com/in/your-profile
+
 📸 Instagram: https://www.instagram.com/your-id
+
 💻 GitHub: https://github.com/your-username
+
 <!--
 **neelsachapara/neelsachapara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
