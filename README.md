@@ -11,7 +11,7 @@ I’m Neel Sachapara, a passionate Web Developer focused on building clean, resp
 
 I value clean code, structured layouts, and practical solutions that scale well and perform reliably.
 
-What I do
+## What I do
 
 Build responsive and accessible websites using HTML, CSS, JavaScript
 Develop dynamic web apps with modern frameworks and libraries
@@ -20,7 +20,7 @@ Integrate frontend applications with backend services and APIs
 Work with databases and basic server-side logic
 Use Git and GitHub for version control and collaboration
 
-Highlights
+## Highlights
 
 Strong fundamentals in Web Development
 Clean and structured UI design
