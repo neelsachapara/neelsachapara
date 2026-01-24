@@ -5,6 +5,7 @@ Web Developer • Frontend-Focused • Backend-Aware
 
 🌐 Website
 📧 Email
+
 ## About me
 
 I’m Neel Sachapara, a passionate Web Developer focused on building clean, responsive, and user-friendly web applications. I enjoy turning ideas into functional products using modern web technologies. I work across the frontend and backend, with a strong foundation in HTML, CSS, JavaScript, and growing experience in full-stack development.
@@ -22,35 +23,35 @@ I value clean code, structured layouts, and practical solutions that scale well 
 
 ## Highlights
 
-Strong fundamentals in Web Development
-Clean and structured UI design
-Practical backend integration knowledge
-Experience with real-world projects and internships
-Continuous learner, focused on improving code quality
+* Strong fundamentals in Web Development.
+* Clean and structured UI design.
+* Practical backend integration knowledge.
+* Experience with real-world projects and internships.
+* Continuous learner, focused on improving code quality.
 
 ## Tech Stack
 * Frontend
 HTML5, CSS3, JavaScript Responsive Design, Flexbox, Grid Basic React (if applicable)
 
-Backend & Database
+* Backend & Database
 PHP / Node.js (basic) MySQL / PostgreSQL REST APIs
 
-Tools & Workflow
+* Tools & Workflow
 Git & GitHub VS Code Postman Chrome DevTools
 
 ## Projects (Quick Links)
 
 (Replace links with your actual repositories)
 
-🔭 portfolio-website — Personal portfolio showcasing my projects
+* 🔭 portfolio-website — Personal portfolio showcasing my projects
 
 https://github.com/your-username/portfolio
 
-🛒 ecommerce-website — Sample e-commerce website with backend integration
+* 🛒 ecommerce-website — Sample e-commerce website with backend integration
 
 https://github.com/your-username/ecommerce
 
-📘 internship-projects — Projects completed during my internship
+* 📘 internship-projects — Projects completed during my internship
 
 https://github.com/your-username/internship-work
 
