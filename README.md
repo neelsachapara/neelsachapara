@@ -29,7 +29,7 @@ Experience with real-world projects and internships
 Continuous learner, focused on improving code quality
 
 ## Tech Stack
-Frontend
+* Frontend
 HTML5, CSS3, JavaScript Responsive Design, Flexbox, Grid Basic React (if applicable)
 
 Backend & Database
