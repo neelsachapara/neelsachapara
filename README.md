@@ -13,12 +13,12 @@ I value clean code, structured layouts, and practical solutions that scale well 
 
 ## What I do
 
-Build responsive and accessible websites using HTML, CSS, JavaScript
-Develop dynamic web apps with modern frameworks and libraries
-Design clean UI layouts with a focus on usability and performance
-Integrate frontend applications with backend services and APIs
-Work with databases and basic server-side logic
-Use Git and GitHub for version control and collaboration
+* Build responsive and accessible websites using HTML, CSS, JavaScript.
+* Develop dynamic web apps with modern frameworks and libraries.
+* Design clean UI layouts with a focus on usability and performance.
+* Integrate frontend applications with backend services and APIs.
+* Work with databases and basic server-side logic.
+* Use Git and GitHub for version control and collaboration.
 
 ## Highlights
 
