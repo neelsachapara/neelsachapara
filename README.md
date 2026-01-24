@@ -6,7 +6,7 @@ Web Developer • Frontend-Focused • Backend-Aware
 🌐 Website
 📧 Email
 
-About me
+#About me
 
 I’m Neel Sachapara, a passionate Web Developer focused on building clean, responsive, and user-friendly web applications. I enjoy turning ideas into functional products using modern web technologies. I work across the frontend and backend, with a strong foundation in HTML, CSS, JavaScript, and growing experience in full-stack development.
 
