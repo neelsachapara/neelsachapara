@@ -4,17 +4,13 @@ Hi, I’m Neel Sachapara
 Flutter Developer • Mobile & Web • Backend-Aware
 
 
-
-<p align="center">
-<a href="https://your-portfolio-link.com" target="_blank">
-<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0aa2ff?style=for-the-badge">
-</a>
+  <a href="https://your-portfolio-link.com" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0aa2ff?style=for-the-badge">
+  </a>
 <br>
   <a href="mailto:neelsachapara@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-neelsachapara@gmail.com-8b5cf6?style=for-the-badge">
   </a>
-</p>
-
 
 ## About me
 
