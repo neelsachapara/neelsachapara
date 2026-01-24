@@ -43,12 +43,15 @@ Git & GitHub VS Code Postman Chrome DevTools
 (Replace links with your actual repositories)
 
 🔭 portfolio-website — Personal portfolio showcasing my projects
+
 https://github.com/your-username/portfolio
 
 🛒 ecommerce-website — Sample e-commerce website with backend integration
+
 https://github.com/your-username/ecommerce
 
 📘 internship-projects — Projects completed during my internship
+
 https://github.com/your-username/internship-work
 
 ## Open to
