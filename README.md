@@ -72,13 +72,13 @@ Tools & Workflow:
 
 ## Get in touch
 
-📧 Email: your-email@gmail.com
+📧 Email: neelsachapar@gmail.com
 
-🔗 LinkedIn: https://www.linkedin.com/in/your-profile
+🔗 LinkedIn: https://www.linkedin.com/in/neel-sachapara
 
-📸 Instagram: https://www.instagram.com/your-id
+📸 Instagram: https://www.instagram.com/neel_sachapara_
 
-💻 GitHub: https://github.com/your-username
+💻 GitHub: https://github.com/neelsachapara
 
 <!--
 **neelsachapara/neelsachapara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
