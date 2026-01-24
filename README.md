@@ -1,9 +1,10 @@
 ## Hi, I'm Neel 👋
 Hi, I’m Neel Sachapara
 
-Web Developer • Frontend-Focused • Backend-Aware
+Flutter Developer • Mobile & Web • Backend-Aware
 
 🌐 Website
+
 📧 Email
 
 ## About me
@@ -30,14 +31,14 @@ I value clean code, structured layouts, and practical solutions that scale well 
 * Continuous learner, focused on improving code quality.
 
 ## Tech Stack
-* Frontend
-HTML5, CSS3, JavaScript Responsive Design, Flexbox, Grid Basic React (if applicable)
+Frontend:
+ * HTML5, CSS3, JavaScript Responsive Design, Flexbox, Grid Basic React (if applicable)
 
-* Backend & Database
-PHP / Node.js (basic) MySQL / PostgreSQL REST APIs
+Backend & Database:
+* PHP / Node.js (basic) MySQL / PostgreSQL REST APIs
 
-* Tools & Workflow
-Git & GitHub VS Code Postman Chrome DevTools
+Tools & Workflow:
+* Git & GitHub VS Code Postman Chrome DevTools
 
 ## Projects (Quick Links)
 
@@ -45,27 +46,27 @@ Git & GitHub VS Code Postman Chrome DevTools
 
 * 🔭 portfolio-website — Personal portfolio showcasing my projects
 
-https://github.com/your-username/portfolio
+  https://github.com/your-username/portfolio
 
 * 🛒 ecommerce-website — Sample e-commerce website with backend integration
 
-https://github.com/your-username/ecommerce
+  https://github.com/your-username/ecommerce
 
 * 📘 internship-projects — Projects completed during my internship
 
-https://github.com/your-username/internship-work
+  https://github.com/your-username/internship-work
 
 ## Open to
-Internship & entry-level web development roles
-Freelance web development projects
-Learning-focused collaborations
-Hackathons and tech events
+* Internship & entry-level web development roles
+* Freelance web development projects
+* Learning-focused collaborations
+* Hackathons and tech events
 
 ## How I work
-Clean, readable, and well-structured code
-Mobile-first and responsive design approach
-Small commits with clear messages
-Focus on fundamentals before optimization
+* Clean, readable, and well-structured code
+* Mobile-first and responsive design approach
+* Small commits with clear messages
+* Focus on fundamentals before optimization
 
 ## Get in touch
 
