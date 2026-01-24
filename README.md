@@ -1,5 +1,4 @@
 ## Hi, I'm Neel 👋
-Hi, I’m Neel Sachapara
 
 Flutter Developer • Mobile & Web • Backend-Aware
 
@@ -46,8 +45,6 @@ Tools & Workflow:
 * Git & GitHub VS Code Postman Chrome DevTools
 
 ## Projects (Quick Links)
-
-(Replace links with your actual repositories)
 
 * 🔭 portfolio-website — Personal portfolio showcasing my projects
 
