@@ -72,7 +72,7 @@ Tools & Workflow:
 
 ## Get in touch
 
-📧 Email: neelsachapar@gmail.com
+📧 Email: neelsachapara@gmail.com
 
 🔗 LinkedIn: https://www.linkedin.com/in/neel-sachapara
 
